@@ -1,0 +1,13 @@
+======================================================================
+EVIDENCIA: GA7-220501096-AA5-EV02 - API Testing
+======================================================================
+
+1. REGISTRO:
+   - Método: POST
+   - URL: http://localhost:3000/api/auth/register
+   - Body (JSON): { "usuario": "ejemplo", "contrasena": "123456" }
+
+2. LOGIN:
+   - Método: POST
+   - URL: http://localhost:3000/api/auth/login
+   - Body (JSON): { "usuario": "ejemplo", "contrasena": "123456" }
